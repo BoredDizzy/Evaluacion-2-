@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evaluación de Desempeño - TechSolutions</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Evaluación de Desempeño Laboral</h1>
+        <p class="subtitle">Ingresa los datos del colaborador y los puntajes por criterio</p>
+        
+        <form id="formEvaluacion">
+            <div class="input-group">
+                <label for="nombre">Nombre del colaborador</label>
+                <input type="text" id="nombre" placeholder="Ej: María González" required>
+            </div>
+
+            <div class="input-group">
+                <label for="cargo">Cargo</label>
+                <input type="text" id="cargo" placeholder="Ej: Analista de Proyectos" required>
+            </div>
+
+            <div class="criterios-header">
+                <span>CRITERIO</span>
+                <span>PUNTAJE (1-10)</span>
+                <span>PESO (%)</span>
+            </div>
+
+            <div class="criterio-row">
+                <input type="text" id="crit1" value="Puntualidad" readonly>
+                <input type="number" id="pts1" placeholder="1-10" step="0.1">
+                <input type="number" id="peso1" class="peso-input" placeholder="%">
+            </div>
+            <div class="criterio-row">
+                <input type="text" id="crit2" value="Trabajo en equipo" readonly>
+                <input type="number" id="pts2" placeholder="1-10" step="0.1">
+                <input type="number" id="peso2" class="peso-input" placeholder="%">
+            </div>
+            <div class="criterio-row">
+                <input type="text" id="crit3" value="Calidad del trabajo" readonly>
+                <input type="number" id="pts3" placeholder="1-10" step="0.1">
+                <input type="number" id="peso3" class="peso-input" placeholder="%">
+            </div>
+            <div class="criterio-row">
+                <input type="text" id="crit4" value="Productividad" readonly>
+                <input type="number" id="pts4" placeholder="1-10" step="0.1">
+                <input type="number" id="peso4" class="peso-input" placeholder="%">
+            </div>
+            <div class="criterio-row">
+                <input type="text" id="crit5" value="Iniciativa" readonly>
+                <input type="number" id="pts5" placeholder="1-10" step="0.1">
+                <input type="number" id="peso5" class="peso-input" placeholder="%">
+            </div>
+
+            <div id="error-container" class="error-box" style="display: none;"></div>
+
+            <button type="button" id="btnCalcular">Calcular evaluación</button>
+        </form>
+
+        <div id="resultado" class="resultado-area" style="display: none;">
+            </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
